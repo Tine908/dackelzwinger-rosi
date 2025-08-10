@@ -1,0 +1,58 @@
+==============================
+ GIT & BRANCH SPICKZETTEL
+==============================
+
+📌 1. Neues Git-Repo verbinden (nur einmal nötig)
+------------------------------------------------
+git init
+git branch -M main
+git remote add origin https://github.com/DEINUSERNAME/REPO.git
+git add .
+git commit -m "Erste Version"
+git push -u origin main
+
+
+📌 2. Neuen Branch erstellen & wechseln
+------------------------------------------------
+git checkout -b BRANCHNAME
+# Beispiel:
+git checkout -b feature-hero-ausschnitt
+
+
+
+📌 3. Änderungen im Branch speichern
+------------------------------------------------
+git add .
+git commit -m "Kurze Beschreibung der Änderungen"
+git push -u origin BRANCHNAME
+
+
+📌 4. Branch in main übernehmen (MERGE)
+------------------------------------------------
+git checkout main
+git pull
+git merge BRANCHNAME
+git push
+
+
+📌 5. Branch löschen (optional)
+------------------------------------------------
+# Lokal löschen:
+git branch -d BRANCHNAME
+
+# Auf GitHub löschen:
+git push origin --delete BRANCHNAME
+
+
+📌 6. Status & Branches anzeigen
+------------------------------------------------
+git status        # Zeigt geänderte Dateien
+git branch        # Zeigt lokale Branches
+git branch -a     # Zeigt alle (inkl. GitHub)
+git log --oneline # Kompakte Commit-Historie
+
+
+💡 Tipps:
+- Branch-Namen klein + mit Bindestrichen (z. B. `feature-galerie`).
+- Regelmäßig `git pull`, damit du aktuell bleibst.
+- `main` nur mergen, wenn der Branch getestet ist.
