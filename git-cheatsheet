@@ -24,8 +24,8 @@ git checkout -b feature-hero-ausschnitt
 ------------------------------------------------
 git add .
 git commit -m "Kurze Beschreibung der Änderungen"
-git push -u origin BRANCHNAME
-
+git push -u origin BRANCHNAME  -> sagt: „Erstelle diesen Branch auch auf GitHub und verknüpfe ihn mit dem lokalen Branch“.
+Danach kannst du einfach git push nutzen, solange du im Branch bist.
 
 📌 4. Branch in main übernehmen (MERGE)
 ------------------------------------------------
